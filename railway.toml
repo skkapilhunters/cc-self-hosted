@@ -2,5 +2,5 @@
 builder = "NIXPACKS"
 
 [deploy]
-startCommand = "python monitor.py"
-restartPolicyType = "NEVER"
+startCommand = "python -u worker.py"
+restartPolicyType = "ALWAYS"
